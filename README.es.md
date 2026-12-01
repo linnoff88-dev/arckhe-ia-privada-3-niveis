@@ -1,6 +1,6 @@
 # IA privada en 3 niveles — tu IA, en tu máquina, conectada todo el tiempo
 
-[![IA privada en 3 niveles](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![IA privada en 3 niveles](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,13 +14,13 @@ cifras en la guía.
 
 ## 📖 Guía de uso
 
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 ## Los 3 niveles
 
 | Nivel | Dónde se ejecuta el modelo | Qué pagas | Dónde está |
 |---|---|---|---|
-| 1 · API | servidor de otra empresa | por uso | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/ |
+| 1 · API | servidor de otra empresa | por uso | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/ |
 | 2 · Local | en tu computadora | electricidad y disco | [`kit/guias/2-local.md`](kit/guias/2-local.md) (en portugués) |
 | 3 · Siempre conectada | GPU de casa por Tailscale (A) o VPS sin GPU (B) | nada (A) o la VPS (B) | [`kit/guias/3-sempre-ligada.md`](kit/guias/3-sempre-ligada.md) (en portugués) |
 | + Voz | Jarvis Local con cerebro sin censura | nada | [`kit/guias/4-voz-jarvis.md`](kit/guias/4-voz-jarvis.md) (en portugués) |

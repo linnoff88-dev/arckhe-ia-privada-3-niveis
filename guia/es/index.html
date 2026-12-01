@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA privada en 3 niveles — tu IA, en tu máquina, conectada todo el tiempo</title>
 <meta name="description" content="Kit gratuito de ARCKHÉ: elige el modelo de IA adecuado para tu máquina (normal o sin censura), ejecútalo todo localmente y úsalo desde el celular con Tailscale, sin abrir puertos en internet. Con velocidades medidas.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1000px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -149,7 +150,7 @@
     <a class="sec" href="#seguranca">Seguridad</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/ia-privada-3-niveis" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-privada-3-niveis" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -162,10 +163,10 @@
       <p class="lead">Lo que preguntas no sale de tu computadora y puedes usarla desde el celular desde cualquier lugar sin abrir puertos en internet.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/ia-privada-3-niveis" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-ia-privada-3-niveis" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: tu IA privada — local, sin censura y conectada 24 h"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: tu IA privada — local, sin censura y conectada 24 h"></figure>
   </div>
 </header>
 
@@ -201,9 +202,9 @@
   <span class="chip">Qué es</span>
   <h2>Tres niveles, del más fácil al más libre</h2>
   <p class="sub">No necesitas ningún “sistema operativo de agentes” de pago. Son tres componentes abiertos y algunos scripts que comprueban que todo funciona.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Los seis bloques del kit: cuadrante, modelo adecuado, local, Tailscale, VPS sin GPU y voz" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Los seis bloques del kit: cuadrante, modelo adecuado, local, Tailscale, VPS sin GPU y voz" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>☁️ 1 · Por API</h3><p>Un modelo sin censura en el servidor de otra empresa. Rápido de empezar, pero la solicitud sale de tu máquina. Está en el kit hermano <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">IA sin censura, de la manera correcta</a>.</p></div>
+    <div class="card"><h3>☁️ 1 · Por API</h3><p>Un modelo sin censura en el servidor de otra empresa. Rápido de empezar, pero la solicitud sale de tu máquina. Está en el kit hermano <a href="https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/ target="_blank" rel="noopener">IA sin censura, de la manera correcta</a>.</p></div>
     <div class="card"><h3>💻 2 · Local</h3><p><b>Ollama</b> (programa gratuito que ejecuta modelos en la computadora) con el modelo que <code>escolhe_modelo.py</code> recomiende para tu memoria. Nada sale de la máquina.</p></div>
     <div class="card"><h3>📱 3 · Siempre conectada</h3><p><b>Tailscale</b> crea una red privada entre tus dispositivos: el celular usa la tarjeta gráfica de casa (Camino A) o un modelo pequeño en una VPS (Camino B).</p></div>
   </div>
@@ -291,7 +292,7 @@ git --version</span></pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit y ejecuta las pruebas</h3>
     <p>Las pruebas no usan internet ni Ollama: solo comprueban que los scripts estén correctos. Si no tienes git, descarga el ZIP (requisitos) y abre la terminal dentro de la carpeta.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/ia-privada-3-niveis.git
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-ia-privada-3-niveis.git
 cd ia-privada-3-niveis
 python3 -m unittest discover -s kit/testes -v</span>  <span class="c"># termina con OK</span></pre>
   </div></div>
@@ -357,7 +358,7 @@ ss -ltn | grep 11434</span>          <span class="c"># solo 127.0.0.1:11434</spa
 tailscale up</span>                  <span class="c"># abre en el navegador el enlace que aparezca e inicia sesión</span>
 <span class="k">tailscale serve --bg --tcp 11434 tcp://127.0.0.1:11434
 ollama pull huihui_ai/qwen3.5-abliterated:4B
-git clone https://github.com/linnoff88-dev/ia-privada-3-niveis.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-privada-3-niveis.git
 cd ia-privada-3-niveis
 python3 kit/scripts/checa_local.py --so-porta</span></pre>
     <p><b>Prueba de que quedó cerrado:</b> desde tu computadora, <code>http://&lt;IP pública de la VPS&gt;:11434</code> debe fallar y <code>http://&lt;IP Tailscale de la VPS&gt;:11434</code> debe responder. Con <code>tailscale serve</code> activado, <code>--so-porta</code> en la VPS muestra <code>tailscale</code>; desactivado, muestra <code>loopback</code>. Ambos son seguros; <code>aberto</code> nunca lo es. Si no inicias sesión como root, agrega <code>sudo</code> antes de <code>tailscale up</code> y <code>tailscale serve</code>.</p>
@@ -365,7 +366,7 @@ python3 kit/scripts/checa_local.py --so-porta</span></pre>
 
   <div class="step"><div class="b">7</div><div>
     <h3>Opcional: habla con ella</h3>
-    <p>El kit gratuito <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Jarvis Local</a> ya permite conversar por voz 100 % localmente. Agrega a su estante de cerebros las entradas <code>sem_censura</code> y <code>casa</code> de <code>kit/config/jarvis-cerebros.exemplo.json</code> y di “cambia al cerebro sin censura”. La voz necesita una tarjeta gráfica: en la VPS del Camino B, solo texto.</p>
+    <p>El kit gratuito <a href="https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/ target="_blank" rel="noopener">Jarvis Local</a> ya permite conversar por voz 100 % localmente. Agrega a su estante de cerebros las entradas <code>sem_censura</code> y <code>casa</code> de <code>kit/config/jarvis-cerebros.exemplo.json</code> y di “cambia al cerebro sin censura”. La voz necesita una tarjeta gráfica: en la VPS del Camino B, solo texto.</p>
   </div></div>
 
   <div class="tbl" style="margin-top:10px"><table>
@@ -396,7 +397,7 @@ python3 kit/scripts/checa_local.py --so-porta</span></pre>
   <div class="wrap">
     <div class="pill">Ollama</div><div class="pill">Tailscale</div><div class="pill">Python 3</div><div class="pill">Qwen 3.5 · 3.8</div>
     <p style="margin-top:18px">IA privada en 3 niveles · kit gratuito, licencia MIT ·
-      <a href="https://github.com/linnoff88-dev/ia-privada-3-niveis">linnoff88-dev/ia-privada-3-niveis</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ia-privada-3-niveis">linnoff88-dev/ia-privada-3-niveis</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

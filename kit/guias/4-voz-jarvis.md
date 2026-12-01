@@ -1,7 +1,7 @@
 # 4 · Falar com ela: o interruptor "sem censura" no Jarvis local
 
 Você nêo precisa de nenhum "sistema operacional de agentes" pago. O kit gratuito **Jarvis Local** do ARCKHÉ
-(https://linnoff88-dev.github.io/ já faz conversa por voz, ouvidos e memória 100% locais, com
+(https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/ já faz conversa por voz, ouvidos e memória 100% locais, com
 uma prateleira de "cérebros" que você troca falando. Aqui você só acrescenta dois cérebros nessa prateleira.
 
 ## O que acrescentar no `config.json` do Jarvis

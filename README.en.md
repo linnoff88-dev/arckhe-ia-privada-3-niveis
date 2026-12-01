@@ -1,6 +1,6 @@
 # Private AI in 3 Levels — your AI, on your machine, running all the time
 
-[![Private AI in 3 Levels](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Private AI in 3 Levels](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,13 +13,13 @@ Tailscale, or a small model on a VPS. Everything is measured for real, with the 
 
 ## 📖 User guide
 
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 ## The 3 levels
 
 | Level | Where the model runs | What you pay | Where to find it |
 |---|---|---|---|
-| 1 · API | another company’s server | per use | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/ |
+| 1 · API | another company’s server | per use | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/ |
 | 2 · Local | on your computer | electricity and disk space | [`kit/guias/2-local.md`](kit/guias/2-local.md) (in Portuguese) |
 | 3 · Always on | home GPU through Tailscale (A) or a GPU-free VPS (B) | nothing (A) or the VPS (B) | [`kit/guias/3-sempre-ligada.md`](kit/guias/3-sempre-ligada.md) (in Portuguese) |
 | + Voice | Jarvis Local with an uncensored brain | nothing | [`kit/guias/4-voz-jarvis.md`](kit/guias/4-voz-jarvis.md) (in Portuguese) |
