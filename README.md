@@ -1,6 +1,6 @@
 # IA privada em 3 níveis — sua IA, na sua máquina, ligada o tempo todo
 
-[![IA privada em 3 níveis](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/)
+[![IA privada em 3 níveis](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ vídeo de casa pelo Tailscale, ou um modelo pequeno numa VPS. Tudo medido de ver
 
 | Nível | Onde o modelo roda | O que você paga | Onde está |
 |---|---|---|---|
-| 1 · API | servidor de outra empresa | por uso | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/) |
+| 1 · API | servidor de outra empresa | por uso | kit [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/index.html) |
 | 2 · Local | no seu computador | luz e disco | [`kit/guias/2-local.md`](kit/guias/2-local.md) |
 | 3 · Sempre ligada | GPU de casa pelo Tailscale (A) ou VPS sem GPU (B) | nada (A) ou a VPS (B) | [`kit/guias/3-sempre-ligada.md`](kit/guias/3-sempre-ligada.md) |
 | + Voz | Jarvis Local com cérebro sem censura | nada | [`kit/guias/4-voz-jarvis.md`](kit/guias/4-voz-jarvis.md) |
