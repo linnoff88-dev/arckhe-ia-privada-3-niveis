@@ -1,6 +1,6 @@
 # IA privada en 3 niveles — tu IA, en tu máquina, conectada todo el tiempo
 
-[![IA privada en 3 niveles](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
+[![IA privada en 3 niveles](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

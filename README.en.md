@@ -1,6 +1,6 @@
 # Private AI in 3 Levels — your AI, on your machine, running all the time
 
-[![Private AI in 3 Levels](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
+[![Private AI in 3 Levels](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/guia/)](https://linnoff88-dev.github.io/arckhe-ia-privada-3-niveis/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
